@@ -1,0 +1,17 @@
+# Slot Simulator Skills Introduction
+
+## 1. Directory Structure
+- common: 機種共通の仕様を記述する。
+- a_type: Aタイプ固有仕様を記述する。
+- c_type: Cタイプ固有仕様を記述する。
+
+## 2. Update Policy
+- 共通仕様は `.github/skills/common/` を更新する。
+- Aタイプ固有仕様は `.github/skills/a_type/` を更新する。
+- Cタイプ固有仕様は `.github/skills/c_type/` を更新する。
+- 「Aタイプ準拠の既存SKILL」と「新たに提示された仕様」に乖離がある場合は、現在開発中の機種専用SKILLを更新する。
+
+## 3. Current Skill Files
+- common: `lottery-logic.md`
+- a_type: `lottery-logic.md`, `pay-table.md`, `bonus-system.md`
+- c_type: `lottery-logic.md`, `pay-table.md`, `bonus-system.md`
