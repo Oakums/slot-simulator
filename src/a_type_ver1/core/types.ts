@@ -1,4 +1,4 @@
-export type GameState = 'NORMAL' | 'BB' | 'RB';
+export type GameState = 'NORMAL' | 'BB_CONTINUOUS' | 'RB_SPECIAL';
 export type BonusType = 'BB' | 'RB';
 export type ControllableFlag = 'CHERRY' | 'GRAPE' | 'PIERROT' | 'BELL' | 'REPLAY' | 'ICHIMAI_A' | 'ICHIMAI_B';
 

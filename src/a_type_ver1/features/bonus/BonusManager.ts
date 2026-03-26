@@ -3,14 +3,15 @@ import type { BonusConsumeResult, BonusStepResult, BonusType, GameState } from '
 
 export class BonusManager {
   public state: GameState = 'NORMAL';
+  // BB連続作動中は残りのRB作動回数、RB単体中は1から0へ減る。
   public jacCount = 0;
   public remainingPay = 0;
   private payoutLimit = 0;
   private totalPayout = 0;
 
   startBonus(type: BonusType): void {
-    // BBは役物連続作動装置としてJACを複数回シームレス作動、RBは第二種特別役物を1回作動
-    this.state = type;
+    // RBを第一種特別役物の作動単位として扱い、BBはその連続作動装置として扱う。
+    this.state = type === 'BB' ? 'BB_CONTINUOUS' : 'RB_SPECIAL';
     this.jacCount = type === 'BB' ? 3 : 1;
     this.remainingPay = 12;
     this.payoutLimit = type === 'BB' ? BB_PAYOUT_LIMIT : RB_PAYOUT_LIMIT;
@@ -34,6 +35,7 @@ export class BonusManager {
       if (this.jacCount === 0) {
         this.state = 'NORMAL';
       } else {
+        // BB連続作動中は次のRB作動へシームレス遷移する。
         this.remainingPay = 12;
       }
     }

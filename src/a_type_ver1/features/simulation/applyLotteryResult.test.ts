@@ -257,7 +257,7 @@ describe('applyLotteryResult', () => {
     expect(delta).toEqual({ coinInDelta: 4, coinOutDelta: 28, normalGamesDelta: 0, bonusGamesDelta: 2 });
     expect(counts.big).toBe(1);
     expect(counts.bonusGames).toBe(2);
-    expect(manager.state).toBe('BB');
+    expect(manager.state).toBe('BB_CONTINUOUS');
     expect(manager.jacCount).toBe(3);
     expect(manager.remainingPay).toBe(10);
   });

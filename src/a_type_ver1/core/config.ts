@@ -1,6 +1,6 @@
 import type { OneCoinBonusAlignFlags, SlotFlags } from './types';
 
-export const TOTAL_GAMES = 300;
+export const TOTAL_GAMES = 3000;
 export const RNG_MAX = 65536;
 export const BB_PAYOUT_LIMIT = 266;
 export const RB_PAYOUT_LIMIT = 98;

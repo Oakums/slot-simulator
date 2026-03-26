@@ -7,7 +7,7 @@ describe('BonusManager', () => {
 
     manager.startBonus('BB');
 
-    expect(manager.state).toBe('BB');
+    expect(manager.state).toBe('BB_CONTINUOUS');
     expect(manager.jacCount).toBe(3);
     expect(manager.remainingPay).toBe(12);
   });
@@ -20,7 +20,7 @@ describe('BonusManager', () => {
       manager.playOneBonusGame();
     }
 
-    expect(manager.state).toBe('BB');
+    expect(manager.state).toBe('BB_CONTINUOUS');
     expect(manager.jacCount).toBe(2);
     expect(manager.remainingPay).toBe(12);
   });
@@ -68,7 +68,7 @@ describe('BonusManager', () => {
       coinOut: 28,
       bonusGames: 2,
     });
-    expect(manager.state).toBe('BB');
+    expect(manager.state).toBe('BB_CONTINUOUS');
     expect(manager.jacCount).toBe(3);
     expect(manager.remainingPay).toBe(10);
   });
