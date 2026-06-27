@@ -1,15 +1,10 @@
 # A Type Pay Table Skill
 
 ## 1. Payout Rules
-- ベル (BELL): 14枚払い出し。
-- ピエロ (PIERROT): 10枚払い出し。
-- ぶどう (GRAPE): 3枚掛け時8枚、2枚掛け時14枚払い出し。
-- チェリー (CHERRY): 1ラインあたり2枚。通常は2ライン成立で4枚。
-- リプレイ (REPLAY): そのゲームの掛け枚数を払い戻し。
-- 1枚役A/B: 成立ライン一致時のみ1枚払い出し。
+- 機種依存（`a_type_ver1`）のため、詳細は `.github/skills/a_type_ver1/pay-table.md` を参照する。
 
 ## 2. Bonus Align (1 Coin)
-- 1枚掛けボーナス揃え中: ぶどう8枚 / チェリー4枚 / ベル14枚 / ピエロ10枚 / リプレイ1枚 / ハズレ0枚。
+- 機種依存（`a_type_ver1`）のため、詳細は `.github/skills/a_type_ver1/pay-table.md` を参照する。
 
 ## 3. Stop Control Reporting
 - 成功内訳と失敗内訳（取りこぼし）を役別で分離表示する。
